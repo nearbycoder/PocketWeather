@@ -1,0 +1,29 @@
+{
+  "id": "/PocketWeather/",
+  "name": "Pocket Weather",
+  "short_name": "Pocket Weather",
+  "description": "A cosy puzzle game about being the weather. Rain on thirsty gardens, shade hot sheep and gust sailboats home across twelve tilt-shift dioramas.",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#BFD9F2",
+  "theme_color": "#BFD9F2",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
